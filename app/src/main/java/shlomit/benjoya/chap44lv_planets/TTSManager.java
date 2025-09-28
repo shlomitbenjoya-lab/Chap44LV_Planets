@@ -6,6 +6,8 @@ import android.util.Log;
 
 import java.util.Locale;
 
+
+
 public class TTSManager implements TextToSpeech.OnInitListener {
     private TextToSpeech tts = null;
     private boolean isLoaded = false;
